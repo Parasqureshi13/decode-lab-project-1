@@ -12,6 +12,10 @@ This project is a simple static webpage created using **HTML** and **CSS**. It d
 * Images integrated into the webpage
 * Beginner-friendly and easy-to-understand code
 
+
+#live link 
+*  https://parasqureshi13.github.io/decode-lab-project-1/
+
 ## Technologies Used
 
 * HTML5
